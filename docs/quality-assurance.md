@@ -34,9 +34,7 @@ The masking screenshot shows an additional relative-name replacement that is not
 
 ## Limitations
 
-- Only the original README, guide, index and report were available for review.
-- The full original prompts, shared facts block and fixed rules are missing from the repository.
-- Screenshots show partial runs; they do not establish reproducibility of every score.
+- The portfolio presents a historical assessment and captured outputs, not a complete reproducible test suite.
+- Screenshots show partial runs; the original scores were not independently re-evaluated.
 - Results reflect a guided training scenario with fictional examples. They do not demonstrate production accuracy, a privacy guarantee, or a deployed service.
 
-Before any new version is marked as approved, preserve complete prompt and reference material, run the relevant test cases, record the output, evaluate it under an explicit rubric, and obtain human review.

@@ -2,7 +2,7 @@
 
 **Member Services Desk at a Public Library | Prompt Engineering & Quality Assurance**
 
-A portfolio project completed as part of the **Prompt Engineering and Responsible AI Use** training program at SDAIA Academy. This project explores how reusable, structured prompts can support routine member-service tasks while preserving factual accuracy, privacy, and human oversight.
+A portfolio case study documenting a project completed as part of the **Prompt Engineering and Responsible AI Use** training program at SDAIA Academy. This project explores how reusable, structured prompts can support routine member-service tasks while preserving factual accuracy, privacy, and human oversight.
 
 ## Project context
 
@@ -10,7 +10,7 @@ Public-library staff handle recurring inquiries, reminders, request categorizati
 
 ## Scope
 
-Five of the ten tasks in the training scenario were selected for the prompt library:
+This case study covers five member-service tasks evaluated during the training program:
 
 | ID | Task | Intended outcome |
 |---|---|---|
@@ -32,7 +32,7 @@ Five of the ten tasks in the training scenario were selected for the prompt libr
 
 The original training report documents three assessments for each selected template: prompt quality (out of 5), template quality (out of 6), and output quality (out of 5). It records all five as approved under its training rubric.
 
-These are historical exercise results, not independent production validation or evidence of real-world performance. The original prompt, facts, and rules files were not present in the source repository; their contents and the reported approval scores cannot be fully reproduced from the available files.
+These are historical exercise results, not independent production validation or evidence of real-world performance. This portfolio presents the task definitions, responsible-use workflow, assessment methodology, and captured output evidence as a documented case study rather than a downloadable, ready-to-run prompt toolkit.
 
 ## Responsible use
 
@@ -44,8 +44,8 @@ These are historical exercise results, not independent production validation or 
 
 ## Documentation
 
-- [Library guide](library_guide.md): usage and responsible-use checklist
-- [Library index](library_index.md): selected tasks, documented variables, and original naming
+- [Library guide](library_guide.md): training workflow and responsible-use checklist
+- [Library index](library_index.md): five documented tasks and their evaluation references
 - [Quality assurance notes](docs/quality-assurance.md): historical scores, evidence alignment, and limitations
 - [Test results report](Test_Results_Report.pdf): training assessment evidence
 

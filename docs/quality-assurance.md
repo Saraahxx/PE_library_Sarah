@@ -20,7 +20,7 @@ Source: the [original Test Results Report](https://github.com/codesbysaaraah/sar
 
 ## Evidence alignment review
 
-The original report's embedded screenshots are out of order. The observable output content indicates the following association:
+The screenshots in the original training report were out of order. The [reorganized portfolio report](../Test_Results_Report.pdf) aligns each screenshot with its corresponding task, based on the observable output content. This editorial correction does not change any recorded score, and no new tests were performed. The mapping is:
 
 | Task | Original task-text page | Original screenshot page |
 |---|---:|---:|

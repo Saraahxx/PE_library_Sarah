@@ -2,7 +2,7 @@
 
 **Member Services Desk at a Public Library | Prompt Engineering & Quality Assurance**
 
-A portfolio case study documenting a project completed as part of the **Prompt Engineering and Responsible AI Use** training program at SDAIA Academy. This project explores how reusable, structured prompts can support routine member-service tasks while preserving factual accuracy, privacy, and human oversight.
+A portfolio case study documenting a project completed as part of the **Prompt Engineering and Responsible AI Use** training program at SDAIA Academy. This project explores how reusable, structured prompts can support routine member-service tasks with checks for factual accuracy, privacy-conscious handling, and human oversight.
 
 ## Project context
 
@@ -30,7 +30,7 @@ This case study covers five member-service tasks evaluated during the training p
 
 ## Quality assurance
 
-The original training report documents three assessments for each selected template: prompt quality (out of 5), template quality (out of 6), and output quality (out of 5). It records all five as approved under its training rubric.
+The original training report documents three assessments for each selected template: prompt quality (out of 5), template quality (out of 6), and output quality (out of 5). For each of the five tasks, the report records 5/5 for prompt quality, 6/6 for template quality, and 5/5 for output quality, with an overall training status of Approved.
 
 These are historical exercise results, not independent production validation or evidence of real-world performance. This portfolio presents the task definitions, responsible-use workflow, assessment methodology, and captured output evidence as a documented case study rather than a downloadable, ready-to-run prompt toolkit.
 
